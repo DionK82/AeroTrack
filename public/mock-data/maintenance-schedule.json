@@ -1,0 +1,64 @@
+[
+  {
+    "schedule_id": 5001,
+    "asset_id": "G-CDEF",
+    "maintenance_type": "C-Check",
+    "status": "Completed - Awaiting Signoff",
+    "flight_hours_since_last": 550,
+    "flight_hours_limit": 600,
+    "predictive_alert": "Low",
+    "scheduled_start_date": "2025-12-01",
+    "scheduled_end_date": "2025-12-08",
+    "assigned_team": "Maintenance Group 3",
+    "collaborative_notes": [
+      {
+        "user": "rsmith",
+        "timestamp": "2025-12-02T14:30:00Z",
+        "note": "Awaiting delivery of new landing gear actuators. ETA 12/04."
+      },
+      {
+        "user": "jdoe",
+        "timestamp": "2025-12-08T10:00:00Z",
+        "note": "All repairs complete. Awaiting final inspection and return to service."
+      }
+    ]
+  },
+  {
+    "schedule_id": 5002,
+    "asset_id": "N101AB",
+    "maintenance_type": "A-Check",
+    "status": "Alert - Due Soon",
+    "flight_hours_since_last": 145,
+    "flight_hours_limit": 150,
+    "predictive_alert": "High - Engine Oil Analysis anomaly detected.",
+    "scheduled_start_date": "2025-12-10",
+    "scheduled_end_date": "2025-12-11",
+    "assigned_team": "Maintenance Group 1",
+    "collaborative_notes": [
+      {
+        "user": "mchan",
+        "timestamp": "2025-12-04T08:30:00Z",
+        "note": "Engine oil sample sent for re-test to confirm high anomaly alert."
+      }
+    ]
+  },
+  {
+    "schedule_id": 5003,
+    "asset_id": "VP-BCA",
+    "maintenance_type": "Fault Rectification",
+    "status": "In Progress",
+    "flight_hours_since_last": 20,
+    "flight_hours_limit": null,
+    "predictive_alert": "Critical - Hydraulic leak detected on landing.",
+    "scheduled_start_date": "2025-12-03",
+    "scheduled_end_date": "2025-12-05",
+    "assigned_team": "Maintenance Group 2",
+    "collaborative_notes": [
+      {
+        "user": "twhite",
+        "timestamp": "2025-12-03T20:00:00Z",
+        "note": "Hydraulic line 3 replacement required. Part in stock."
+      }
+    ]
+  }
+]

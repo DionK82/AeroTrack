@@ -1,0 +1,107 @@
+<rux-container style="--body-padding: 0">
+  <div slot="header">Aircraft Fleet Data</div>
+  <div slot="tab-bar">
+    <rux-tabs id="tab-set-id-2" small="">
+      <rux-tab id="tab-id-4">Aircraft Status</rux-tab>
+      <rux-tab id="tab-id-5">Compliance Status</rux-tab>
+      <rux-tab id="tab-id-6">Real Time Tracking</rux-tab>
+    </rux-tabs>
+  </div>
+  <div>
+    <rux-tab-panels aria-labelledby="tab-set-id-2">
+      <rux-tab-panel aria-labelledby="tab-id-4">
+        <div style="display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr))">
+          @for (aircraftStatus of aircraftStatuses | async; track aircraftStatus) {
+            <rux-card>
+              <div slot="header" style="display: flex; align-items: center">
+                {{ aircraftStatus.asset_id }}
+              </div>
+              <div style="display: flex; flex-direction: column; justify-content: center">
+                <div>
+                  Last Updated: <rux-datetime>{{ aircraftStatus.last_updated }}</rux-datetime>
+                </div>
+                <div style="display: flex; justify-content: center">
+                  Model: {{ aircraftStatus.model }}
+                </div>
+                <div style="display: flex; justify-content: center">
+                  Status: {{ aircraftStatus.status }}
+                </div>
+              </div>
+              <div slot="footer" style="justify-content: center; display: flex">
+                <rux-button size="small" (click)="onAssetSelected(aircraftStatus.asset_id)"
+                  >See Details</rux-button
+                >
+              </div>
+            </rux-card>
+          }
+        </div>
+      </rux-tab-panel>
+      <rux-tab-panel aria-labelledby="tab-id-5">
+        <rux-table>
+          <rux-table-header>
+            <rux-table-header-row>
+              <rux-table-header-cell> Airworthiness Certificate </rux-table-header-cell>
+              <rux-table-header-cell> Last Inspection Date </rux-table-header-cell>
+              <rux-table-header-cell> Next Audit Due </rux-table-header-cell>
+            </rux-table-header-row>
+          </rux-table-header>
+          <rux-table-body>
+            @for (aircraftStatus of aircraftStatuses | async; track aircraftStatus) {
+              <rux-table-row>
+                <rux-table-cell>{{
+                  aircraftStatus.compliance_status.airworthiness_certificate
+                }}</rux-table-cell>
+                <rux-table-cell>{{
+                  aircraftStatus.compliance_status.last_inspection_date
+                }}</rux-table-cell>
+                <rux-table-cell>{{
+                  aircraftStatus.compliance_status.next_audit_due
+                }}</rux-table-cell>
+              </rux-table-row>
+            }
+          </rux-table-body>
+        </rux-table>
+      </rux-tab-panel>
+      <rux-tab-panel aria-labelledby="tab-id-6">
+        <rux-table>
+          <rux-table-header>
+            <rux-table-header-row>
+              <rux-table-header-cell> Altitude Feet </rux-table-header-cell>
+              <rux-table-header-cell> Flight Phase </rux-table-header-cell>
+              <rux-table-header-cell> Heading Deg </rux-table-header-cell>
+              <rux-table-header-cell> Latitude </rux-table-header-cell>
+              <rux-table-header-cell> Longitude </rux-table-header-cell>
+              <rux-table-header-cell> Speed Knots </rux-table-header-cell>
+            </rux-table-header-row>
+          </rux-table-header>
+          <rux-table-body>
+            @for (aircraftStatus of aircraftStatuses | async; track aircraftStatus) {
+              <rux-table-row>
+                <rux-table-cell>{{ aircraftStatus.real_time_tracking.altitude_ft }}</rux-table-cell>
+                <rux-table-cell>{{
+                  aircraftStatus.real_time_tracking.flight_phase
+                }}</rux-table-cell>
+                <rux-table-cell>{{ aircraftStatus.real_time_tracking.heading_deg }}</rux-table-cell>
+                <rux-table-cell>{{ aircraftStatus.real_time_tracking.latitude }}</rux-table-cell>
+                <rux-table-cell>{{ aircraftStatus.real_time_tracking.longitude }}</rux-table-cell>
+                <rux-table-cell>{{ aircraftStatus.real_time_tracking.speed_knots }}</rux-table-cell>
+              </rux-table-row>
+            }
+          </rux-table-body>
+        </rux-table>
+      </rux-tab-panel>
+    </rux-tab-panels>
+  </div>
+</rux-container>
+@if (maintenanceScheduleSignal() !== undefined) {
+  <rux-container>
+    <div slot="header">Maintenance Schedule</div>
+    <app-maintenance-schedule-pane [maintenanceSchedule]="maintenanceScheduleSignal()" />
+  </rux-container>
+}
+@if (fuelLogSignal() !== undefined) {
+  <rux-container>
+    <div slot="header">Fuel Log</div>
+    <app-fuel-logs-pane [fuelLog]="fuelLogSignal()" />
+  </rux-container>
+}

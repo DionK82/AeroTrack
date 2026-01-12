@@ -1,0 +1,28 @@
+<rux-table>
+  <rux-table-header>
+    <rux-table-header-row>
+      <rux-table-header-cell>Log ID</rux-table-header-cell>
+      <rux-table-header-cell>Arrival Airport</rux-table-header-cell>
+      <rux-table-header-cell>Cost Savings Insight</rux-table-header-cell>
+      <rux-table-header-cell>Departure Airport</rux-table-header-cell>
+      <rux-table-header-cell>Flight Date</rux-table-header-cell>
+      <rux-table-header-cell>Flight Departure Hours</rux-table-header-cell>
+      <rux-table-header-cell>Fuel Consumed Gallons</rux-table-header-cell>
+      <rux-table-header-cell>Fuel Efficiency GPH</rux-table-header-cell>
+      <rux-table-header-cell>Fuel Loaded Gallons</rux-table-header-cell>
+    </rux-table-header-row>
+  </rux-table-header>
+  <rux-table-body>
+    <rux-table-row>
+      <rux-table-cell>{{ fuelLog()?.log_id }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.arrival_airport }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.cost_savings_insight }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.departure_airport }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.flight_date }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.flight_duration_hours }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.fuel_consumed_gallons }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.fuel_efficiency_gph }}</rux-table-cell>
+      <rux-table-cell>{{ fuelLog()?.fuel_loaded_gallons }}</rux-table-cell>
+    </rux-table-row>
+  </rux-table-body>
+</rux-table>

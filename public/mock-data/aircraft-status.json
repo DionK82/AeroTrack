@@ -1,0 +1,97 @@
+[
+  {
+    "asset_id": "N101AB",
+    "model": "Boeing 737-800",
+    "status": "In Flight",
+    "last_updated": "2025-12-04T08:00:00Z",
+    "real_time_tracking": {
+      "latitude": 39.8561,
+      "longitude": -104.6737,
+      "altitude_ft": 30000,
+      "speed_knots": 450,
+      "heading_deg": 90,
+      "flight_phase": "Descent"
+    },
+    "compliance_status": {
+      "airworthiness_certificate": "Valid",
+      "last_inspection_date": "2025-11-15",
+      "next_audit_due": "2026-05-01"
+    }
+  },
+  {
+    "asset_id": "G-CDEF",
+    "model": "Airbus A320neo",
+    "status": "Awaiting Crew Assignment",
+    "last_updated": "2025-12-04T09:30:00Z",
+    "real_time_tracking": {
+      "latitude": 51.4776,
+      "longitude": -0.4613,
+      "altitude_ft": 0,
+      "speed_knots": 0,
+      "heading_deg": 0,
+      "flight_phase": "Gate"
+    },
+    "compliance_status": {
+      "airworthiness_certificate": "Valid",
+      "last_inspection_date": "2025-09-01",
+      "next_audit_due": "2026-03-01"
+    }
+  },
+  {
+    "asset_id": "B-789XYZ",
+    "model": "Cessna 172",
+    "status": "Ready for Flight",
+    "last_updated": "2025-12-03T12:00:00Z",
+    "real_time_tracking": {
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "altitude_ft": 0,
+      "speed_knots": 0,
+      "heading_deg": 0,
+      "flight_phase": "Gate"
+    },
+    "compliance_status": {
+      "airworthiness_certificate": "Valid",
+      "last_inspection_date": "2025-10-20",
+      "next_audit_due": "2026-10-20"
+    }
+  },
+  {
+    "asset_id": "JA888J",
+    "model": "Boeing 787-9 Dreamliner",
+    "status": "Operational",
+    "last_updated": "2025-12-04T09:00:00Z",
+    "real_time_tracking": {
+      "latitude": 35.5523,
+      "longitude": 139.782,
+      "altitude_ft": 0,
+      "speed_knots": 0,
+      "heading_deg": 0,
+      "flight_phase": "Gate"
+    },
+    "compliance_status": {
+      "airworthiness_certificate": "Valid",
+      "last_inspection_date": "2025-10-05",
+      "next_audit_due": "2026-04-01"
+    }
+  },
+  {
+    "asset_id": "VP-BCA",
+    "model": "Embraer E195",
+    "status": "Unscheduled Maintenance",
+    "last_updated": "2025-12-03T18:00:00Z",
+    "real_time_tracking": {
+      "latitude": 25.7932,
+      "longitude": -80.2901,
+      "altitude_ft": 0,
+      "speed_knots": 0,
+      "heading_deg": 0,
+      "flight_phase": "Hangar"
+    },
+    "compliance_status": {
+      "airworthiness_certificate": "Expired",
+      "last_inspection_date": "2024-11-01",
+      "next_audit_due": "2025-12-01"
+    }
+  }
+]

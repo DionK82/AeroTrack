@@ -1,0 +1,30 @@
+<rux-table>
+  <rux-table-header>
+    <rux-table-header-row>
+      <rux-table-header-cell>Asset ID</rux-table-header-cell>
+      <rux-table-header-cell>Assigned Team</rux-table-header-cell>
+      <rux-table-header-cell>Flight Hours Limit</rux-table-header-cell>
+      <rux-table-header-cell>Flight Hours Since Last</rux-table-header-cell>
+      <rux-table-header-cell>Maintenance Type</rux-table-header-cell>
+      <rux-table-header-cell>Predictive Alert</rux-table-header-cell>
+      <rux-table-header-cell>Schedule ID</rux-table-header-cell>
+      <rux-table-header-cell>Scheduled Start Date</rux-table-header-cell>
+      <rux-table-header-cell>Scheduled End Date</rux-table-header-cell>
+      <rux-table-header-cell>Status</rux-table-header-cell>
+    </rux-table-header-row>
+  </rux-table-header>
+  <rux-table-body>
+    <rux-table-row>
+      <rux-table-cell>{{ maintenanceSchedule()?.asset_id }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.assigned_team }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.flight_hours_limit }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.flight_hours_since_last }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.maintenance_type }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.predictive_alert }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.schedule_id }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.scheduled_start_date }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.scheduled_end_date }}</rux-table-cell>
+      <rux-table-cell>{{ maintenanceSchedule()?.status }}</rux-table-cell>
+    </rux-table-row>
+  </rux-table-body>
+</rux-table>

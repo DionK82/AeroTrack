@@ -1,0 +1,50 @@
+[
+  {
+    "log_id": 8001,
+    "asset_id": "N101AB",
+    "flight_date": "2025-12-03",
+    "departure_airport": "LAX",
+    "arrival_airport": "JFK",
+    "fuel_loaded_gallons": 10500,
+    "fuel_consumed_gallons": 8950,
+    "flight_duration_hours": 5.5,
+    "fuel_efficiency_gph": 1627.27,
+    "cost_savings_insight": "Used high-altitude routing, saving an estimated 50 gallons."
+  },
+  {
+    "log_id": 8002,
+    "asset_id": "G-CDEF",
+    "flight_date": "2025-11-30",
+    "departure_airport": "LHR",
+    "arrival_airport": "CDG",
+    "fuel_loaded_gallons": 4500,
+    "fuel_consumed_gallons": 3800,
+    "flight_duration_hours": 1.2,
+    "fuel_efficiency_gph": 3166.67,
+    "cost_savings_insight": "Standard operating procedure."
+  },
+  {
+    "log_id": 8003,
+    "asset_id": "JA888J",
+    "flight_date": "2025-12-04",
+    "departure_airport": "HND",
+    "arrival_airport": "SEA",
+    "fuel_loaded_gallons": 18000,
+    "fuel_consumed_gallons": 15500,
+    "flight_duration_hours": 8.0,
+    "fuel_efficiency_gph": 1937.5,
+    "cost_savings_insight": "Significant headwind encountered; used 400 gallons more than planned."
+  },
+  {
+    "log_id": 8004,
+    "asset_id": "B-789XYZ",
+    "flight_date": "2025-12-01",
+    "departure_airport": "TEB",
+    "arrival_airport": "PVD",
+    "fuel_loaded_gallons": 50,
+    "fuel_consumed_gallons": 35,
+    "flight_duration_hours": 1.5,
+    "fuel_efficiency_gph": 23.33,
+    "cost_savings_insight": "Pilot utilized favorable tailwind."
+  }
+]
